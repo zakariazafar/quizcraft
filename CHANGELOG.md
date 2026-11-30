@@ -2,6 +2,10 @@
 
 All notable changes to this project are recorded here, grouped by date (newest first). Every commit adds at least one bullet under its date.
 
+## 2026-11-30
+
+- quiz: add past-tense-fil-conjugation-meanings (20 questions, mixed English/Arabic) practising the فِعْلٌ مَاضٍ chart of نَصَرَ on the 14 practice verbs: 13 questions read a conjugated verb and pick its meaning, 7 give a meaning and pick the Arabic form; every one of the 14 persons appears; غَفَرَ taken as "He forgave" (the source chart's "He knew" was a typo), the duplicate نَظَرَ row and the hollow verb أَرَادَ left out; correct answers spread 5/5/5/5
+
 ## 2026-11-18
 
 - quiz: add noun-sentence-abnormally-normal-order-of-components (20 questions, mixed English/Arabic) on MBK muqaddam + M muakkhar sentences: لِ and عِنْدَ give "X has ...", فِي and بَيْنَ give "There is ...", and ONLY is added only when the Mubtada muakkhar is proper; every example a verbless Quranic noun sentence with its reference; correct answers spread 5/5/5/5
