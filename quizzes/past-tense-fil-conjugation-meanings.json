@@ -1,0 +1,493 @@
+{
+  "$schema": "../schema/quiz.schema.json",
+  "id": "past-tense-fil-conjugation-meanings",
+  "version": 1,
+  "active": true,
+  "title": "Past tense fi'l (فِعْلٌ مَاضٍ) - meaning of each conjugation",
+  "description": "Practise the past tense chart of نَصَرَ (He helped) on the practice verbs: read a conjugated verb and pick its meaning, or pick the Arabic form for a given meaning. Covers all 14 persons (3rd, 2nd and 1st person; singular, dual and plural).",
+  "language": "mixed",
+  "createdAt": "2026-11-30",
+  "source": "Owner's lesson chart: فِعْلٌ مَاضٍ (past tense fi'l) conjugation of نَصَرَ, and its practice verb list",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What does كَفَرُوا mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They all (m) disbelieved"
+        },
+        {
+          "id": "b",
+          "text": "Both of them (m) disbelieved"
+        },
+        {
+          "id": "c",
+          "text": "All of you (m) disbelieved"
+        },
+        {
+          "id": "d",
+          "text": "He disbelieved"
+        }
+      ],
+      "correct": "a",
+      "explanation": "كَفَرُوا ends in ـُوا, the ending for هُمْ, just like هُمْ نَصَرُوا = They all (m) helped. So هُمْ كَفَرُوا = They all (m) disbelieved."
+    },
+    {
+      "id": "q2",
+      "text": "What does خَلَقْنَا mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They all (f) created"
+        },
+        {
+          "id": "b",
+          "text": "I created"
+        },
+        {
+          "id": "c",
+          "text": "We created"
+        },
+        {
+          "id": "d",
+          "text": "All of you (f) created"
+        }
+      ],
+      "correct": "c",
+      "explanation": "خَلَقْنَا ends in ـْنَا, the ending for نَحْنُ, just like نَحْنُ نَصَرْنَا = We helped. Do not confuse it with ـْنَ (هُنَّ, they all f)."
+    },
+    {
+      "id": "q3",
+      "text": "What does سَمِعْتُ mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "You (m) heard"
+        },
+        {
+          "id": "b",
+          "text": "I heard"
+        },
+        {
+          "id": "c",
+          "text": "You (f) heard"
+        },
+        {
+          "id": "d",
+          "text": "She heard"
+        }
+      ],
+      "correct": "b",
+      "explanation": "سَمِعْتُ ends in ـْتُ (with a dhammah), the ending for أَنَا, just like أَنَا نَصَرْتُ = I helped. ـْتَ is you (m) and ـْتِ is you (f)."
+    },
+    {
+      "id": "q4",
+      "text": "What does أَرْسَلَتْ mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "You (m) sent (a messenger)"
+        },
+        {
+          "id": "b",
+          "text": "I sent (a messenger)"
+        },
+        {
+          "id": "c",
+          "text": "Both of them (f) sent (a messenger)"
+        },
+        {
+          "id": "d",
+          "text": "She sent (a messenger)"
+        }
+      ],
+      "correct": "d",
+      "explanation": "أَرْسَلَتْ ends in ـَتْ (fathah on the last root letter, sukoon on the taa), the ending for هِيَ, just like هِيَ نَصَرَتْ = She helped."
+    },
+    {
+      "id": "q5",
+      "text": "What does عَمِلْتُمْ mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All of you (m) worked"
+        },
+        {
+          "id": "b",
+          "text": "Both of you worked"
+        },
+        {
+          "id": "c",
+          "text": "They all (m) worked"
+        },
+        {
+          "id": "d",
+          "text": "All of you (f) worked"
+        }
+      ],
+      "correct": "a",
+      "explanation": "عَمِلْتُمْ ends in ـْتُمْ, the ending for أَنْتُمْ, just like أَنْتُمْ نَصَرْتُمْ = All of you (m) helped."
+    },
+    {
+      "id": "q6",
+      "text": "What does ذَكَرَتَا mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "She remembered"
+        },
+        {
+          "id": "b",
+          "text": "Both of them (m) remembered"
+        },
+        {
+          "id": "c",
+          "text": "Both of them (f) remembered"
+        },
+        {
+          "id": "d",
+          "text": "Both of you remembered"
+        }
+      ],
+      "correct": "c",
+      "explanation": "ذَكَرَتَا ends in ـَتَا, the ending for هُمَا (feminine), just like هُمَا نَصَرَتَا = Both of them (f) helped. The masculine dual is ذَكَرَا, without the taa."
+    },
+    {
+      "id": "q7",
+      "text": "What does جَعَلْتَ mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I made"
+        },
+        {
+          "id": "b",
+          "text": "You (m) made"
+        },
+        {
+          "id": "c",
+          "text": "You (f) made"
+        },
+        {
+          "id": "d",
+          "text": "She made"
+        }
+      ],
+      "correct": "b",
+      "explanation": "جَعَلْتَ ends in ـْتَ (with a fathah), the ending for أَنْتَ, just like أَنْتَ نَصَرْتَ = You (m) helped."
+    },
+    {
+      "id": "q8",
+      "text": "What does نَظَرْنَ mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "We observed"
+        },
+        {
+          "id": "b",
+          "text": "All of you (f) observed"
+        },
+        {
+          "id": "c",
+          "text": "They all (m) observed"
+        },
+        {
+          "id": "d",
+          "text": "They all (f) observed"
+        }
+      ],
+      "correct": "d",
+      "explanation": "نَظَرْنَ ends in ـْنَ, the ending for هُنَّ, just like هُنَّ نَصَرْنَ = They all (f) helped. We observed would be نَظَرْنَا."
+    },
+    {
+      "id": "q9",
+      "text": "What does قَتَلْتُمَا mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both of you killed"
+        },
+        {
+          "id": "b",
+          "text": "All of you (m) killed"
+        },
+        {
+          "id": "c",
+          "text": "Both of them (m) killed"
+        },
+        {
+          "id": "d",
+          "text": "Both of them (f) killed"
+        }
+      ],
+      "correct": "a",
+      "explanation": "قَتَلْتُمَا ends in ـْتُمَا, the ending for أَنْتُمَا, just like أَنْتُمَا نَصَرْتُمَا = Both of you helped. The same form is used for two men and for two women."
+    },
+    {
+      "id": "q10",
+      "text": "What does عَلِمْتِ mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "You (m) knew"
+        },
+        {
+          "id": "b",
+          "text": "I knew"
+        },
+        {
+          "id": "c",
+          "text": "She knew"
+        },
+        {
+          "id": "d",
+          "text": "You (f) knew"
+        }
+      ],
+      "correct": "d",
+      "explanation": "عَلِمْتِ ends in ـْتِ (with a kasrah), the ending for أَنْتِ, just like أَنْتِ نَصَرْتِ = You (f) helped."
+    },
+    {
+      "id": "q11",
+      "text": "What does أَنْزَلَا mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He sent down"
+        },
+        {
+          "id": "b",
+          "text": "Both of them (m) sent down"
+        },
+        {
+          "id": "c",
+          "text": "They all (m) sent down"
+        },
+        {
+          "id": "d",
+          "text": "Both of you sent down"
+        }
+      ],
+      "correct": "b",
+      "explanation": "أَنْزَلَا ends in ـَا, the ending for هُمَا (masculine), just like هُمَا نَصَرَا = Both of them (m) helped. They all (m) would be أَنْزَلُوا."
+    },
+    {
+      "id": "q12",
+      "text": "What does غَفَرْتُنَّ mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They all (f) forgave"
+        },
+        {
+          "id": "b",
+          "text": "All of you (m) forgave"
+        },
+        {
+          "id": "c",
+          "text": "All of you (f) forgave"
+        },
+        {
+          "id": "d",
+          "text": "Both of you forgave"
+        }
+      ],
+      "correct": "c",
+      "explanation": "غَفَرْتُنَّ ends in ـْتُنَّ, the ending for أَنْتُنَّ, just like أَنْتُنَّ نَصَرْتُنَّ = All of you (f) helped."
+    },
+    {
+      "id": "q13",
+      "text": "What does رَجَعَ mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He returned"
+        },
+        {
+          "id": "b",
+          "text": "She returned"
+        },
+        {
+          "id": "c",
+          "text": "You (m) returned"
+        },
+        {
+          "id": "d",
+          "text": "They all (m) returned"
+        }
+      ],
+      "correct": "a",
+      "explanation": "رَجَعَ is the base form with a fathah on the last letter and no added ending, the form for هُوَ, just like هُوَ نَصَرَ = He helped."
+    },
+    {
+      "id": "q14",
+      "text": "How do you say \"She lied\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "كَذَّبْتَ"
+        },
+        {
+          "id": "b",
+          "text": "كَذَّبَتْ"
+        },
+        {
+          "id": "c",
+          "text": "كَذَّبْتُ"
+        },
+        {
+          "id": "d",
+          "text": "كَذَّبَتَا"
+        }
+      ],
+      "correct": "b",
+      "explanation": "For هِيَ add ـَتْ to the base form: هِيَ نَصَرَتْ = She helped, so هِيَ كَذَّبَتْ = She lied. كَذَّبْتَ = You (m) lied, كَذَّبْتُ = I lied, كَذَّبَتَا = Both of them (f) lied."
+    },
+    {
+      "id": "q15",
+      "text": "How do you say \"They all (m) expelled\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "أَخْرَجَا"
+        },
+        {
+          "id": "b",
+          "text": "أَخْرَجْنَ"
+        },
+        {
+          "id": "c",
+          "text": "أَخْرَجْتُمْ"
+        },
+        {
+          "id": "d",
+          "text": "أَخْرَجُوا"
+        }
+      ],
+      "correct": "d",
+      "explanation": "For هُمْ add ـُوا: هُمْ نَصَرُوا = They all (m) helped, so هُمْ أَخْرَجُوا = They all (m) expelled. أَخْرَجْنَ is they all (f) and أَخْرَجْتُمْ is all of you (m)."
+    },
+    {
+      "id": "q16",
+      "text": "How do you say \"We sent (a messenger)\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "أَرْسَلْنَ"
+        },
+        {
+          "id": "b",
+          "text": "أَرْسَلْتُ"
+        },
+        {
+          "id": "c",
+          "text": "أَرْسَلْنَا"
+        },
+        {
+          "id": "d",
+          "text": "أَرْسَلْتُمَا"
+        }
+      ],
+      "correct": "c",
+      "explanation": "For نَحْنُ add ـْنَا: نَحْنُ نَصَرْنَا = We helped, so نَحْنُ أَرْسَلْنَا = We sent (a messenger). أَرْسَلْنَ, without the final alif, is They all (f) sent."
+    },
+    {
+      "id": "q17",
+      "text": "How do you say \"All of you (m) knew\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "عَلِمْتُمْ"
+        },
+        {
+          "id": "b",
+          "text": "عَلِمُوا"
+        },
+        {
+          "id": "c",
+          "text": "عَلِمْتُنَّ"
+        },
+        {
+          "id": "d",
+          "text": "عَلِمْتُمَا"
+        }
+      ],
+      "correct": "a",
+      "explanation": "For أَنْتُمْ add ـْتُمْ: أَنْتُمْ نَصَرْتُمْ = All of you (m) helped, so أَنْتُمْ عَلِمْتُمْ = All of you (m) knew. عَلِمْتُنَّ is all of you (f) and عَلِمْتُمَا is both of you."
+    },
+    {
+      "id": "q18",
+      "text": "How do you say \"I worked\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "عَمِلْتَ"
+        },
+        {
+          "id": "b",
+          "text": "عَمِلْتِ"
+        },
+        {
+          "id": "c",
+          "text": "عَمِلَتْ"
+        },
+        {
+          "id": "d",
+          "text": "عَمِلْتُ"
+        }
+      ],
+      "correct": "d",
+      "explanation": "For أَنَا add ـْتُ with a dhammah: أَنَا نَصَرْتُ = I helped, so أَنَا عَمِلْتُ = I worked. عَمِلْتَ = You (m) worked, عَمِلْتِ = You (f) worked, عَمِلَتْ = She worked."
+    },
+    {
+      "id": "q19",
+      "text": "How do you say \"Both of them (m) created\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "خَلَقَتَا"
+        },
+        {
+          "id": "b",
+          "text": "خَلَقَا"
+        },
+        {
+          "id": "c",
+          "text": "خَلَقْتُمَا"
+        },
+        {
+          "id": "d",
+          "text": "خَلَقُوا"
+        }
+      ],
+      "correct": "b",
+      "explanation": "For هُمَا (masculine) add ـَا: هُمَا نَصَرَا = Both of them (m) helped, so هُمَا خَلَقَا = Both of them (m) created. خَلَقَتَا is the feminine dual."
+    },
+    {
+      "id": "q20",
+      "text": "How do you say \"They all (f) disbelieved\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "كَفَرْنَا"
+        },
+        {
+          "id": "b",
+          "text": "كَفَرْتُنَّ"
+        },
+        {
+          "id": "c",
+          "text": "كَفَرْنَ"
+        },
+        {
+          "id": "d",
+          "text": "كَفَرَتْ"
+        }
+      ],
+      "correct": "c",
+      "explanation": "For هُنَّ add ـْنَ: هُنَّ نَصَرْنَ = They all (f) helped, so هُنَّ كَفَرْنَ = They all (f) disbelieved. كَفَرْنَا = We disbelieved, كَفَرْتُنَّ = All of you (f) disbelieved."
+    }
+  ]
+}
